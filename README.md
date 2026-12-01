@@ -134,6 +134,7 @@ A curated collection of the best resources for frontend development and web desi
 - [Anime.js](https://animejs.com/) — Lightweight and flexible JavaScript animation library.
 - [Framer Motion](https://www.framer.com/motion/) — Production-ready React animation
 - [LottieFiles](https://lottiefiles.com/) — Animate SVGs with JSON
+- [ExodeUI](https://www.exodeui.com/) — Physics-driven UI animation engine, 220+ interactive cursor-tracking mascots, and state-driven animated icons
 
 ### CSS Animation
 
