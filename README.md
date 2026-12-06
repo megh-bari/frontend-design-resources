@@ -56,6 +56,7 @@ A curated collection of the best resources for frontend development and web desi
 - [Feather Icons](https://feathericons.com/) — Simple, clean open-source icons
 - [Lucide](https://lucide.dev/) — Clean, consistent open-source icons
 - [Tabler Icons](https://tabler.io/icons) — Sharp, customizable SVG icon set
+- [Icondusk](https://icondusk.com) — Free icons for websites, apps and presentations, free for commercial use with no signup.
 
 ---
 
