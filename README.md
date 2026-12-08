@@ -243,6 +243,7 @@ A curated collection of the best resources for frontend development and web desi
 
 ## Bonus: Fun/Utility
 
+- [BestJSON](https://bestjson.com/) — Free browser-based JSON formatting and validation with local input processing
 - [Readme Typing SVG](https://readme-typing-svg.herokuapp.com/demo/) — Animated typing SVG for README files
 
 ---
