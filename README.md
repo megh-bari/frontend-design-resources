@@ -108,6 +108,7 @@ A curated collection of the best resources for frontend development and web desi
 - [Uiverse](https://uiverse.io/) — Community-driven UI elements
 - [Aceternity UI](https://ui.aceternity.com/) — Modern React components
 - [Shadcn/UI](https://ui.shadcn.com/) — Customizable React components
+- [Gelatin UI](https://gelatinui.com/) — React controls and blocks with live previews and shadcn installation
 - [ReactBits](https://www.reactbits.dev/) — Useful React component snippets
 - [HeroUI](https://www.heroui.com/) — Beautiful React components
 - [MagicUI](https://magicui.design/) — Animated React components
