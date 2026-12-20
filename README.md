@@ -188,6 +188,7 @@ A curated collection of the best resources for frontend development and web desi
 ## Prototyping Tools
 
 - [Figma](https://figma.com/) — Collaborative design and prototyping
+- [Kite (kite.new)](https://kite.new) — Agent-first design tool with full Figma-class editing. Humans + agents on one canvas. Hosted MCP.
 - [Sketch](https://sketch.com/) — Digital design toolkit (Mac)
 - [Adobe XD](https://www.adobe.com/products/xd.html) — UI/UX design and prototyping
 - [InVision](https://invisionapp.com/) — Digital product design platform
